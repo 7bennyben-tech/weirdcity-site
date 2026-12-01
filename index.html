@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<title>WeirdCity Studio</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a plain legal document
+   IDEA a printed policy leaflet from a small studio
+   PICTURE none beyond the title band; the text is the content
+   COLOUR white, black, one emerald band; night deep green
+   TYPE Schibsted Grotesk 800 + Schibsted Grotesk
+   LAYOUT title band on top, nav links, one readable column below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#111,#e9f5ee);--band:light-dark(#00a86b,#0b3a26);--bandink:light-dark(#ffffff,#e9f5ee);--muted:light-dark(#444,#b7cfc2);--rule:light-dark(#ddd,#1d4a35);--yt:#ff0033}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header.band{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+h1{font-weight:800;font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+header p{margin:0;font-size:16px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:16px}
+nav a{color:var(--bandink);font-weight:800}
+main{max-width:780px}
+h2{font-size:22px;font-weight:800;margin:32px 0 6px;letter-spacing:-.01em}
+p,li{max-width:68ch}
+a{color:inherit}
+.yt{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--yt);border-radius:10px;padding:10px 14px;font-weight:800;margin:8px 0}
+.yt i{display:inline-block;width:0;height:0;border-left:14px solid var(--yt);border-top:9px solid transparent;border-bottom:9px solid transparent}
+footer{border-top:1px solid var(--rule);color:var(--muted);font-size:15px}
+</style></head><body>
+<header class="band"><h1>WeirdCity Studio</h1><p>WeirdCity Studio · Last updated 1 December 2026</p>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<main class="band">
+<p>WeirdCity Studio makes WeirdCity: short animated stories about strange little towns, in a blocky 3D style. New shorts go out every day.</p>
+<div class="yt"><i></i>Watch on YouTube: RushAIentertainment</div>
+<p>Also on TikTok (@weirdcitystudios) and Instagram (@weirdcitystories).</p>
+<h2>About our publishing tool</h2>
+<p>We use our own small tool, WeirdCity Studio, to upload our videos to our own channel. It uses YouTube API Services. It has one user, the studio's owner, and collects no data about viewers.</p>
+<ul>
+<li><a href="privacy.html"><b>Privacy Policy</b></a></li>
+<li><a href="terms.html"><b>Terms of Service</b></a></li>
+<li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></li>
+<li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+<li>Remove the tool's access to a Google account: <a href="https://security.google.com/settings/security/permissions">Google security settings page</a></li>
+</ul>
+</main>
+<footer class="band">WeirdCity Studio makes the WeirdCity animated shorts. WeirdCity Studio uses YouTube API Services. Questions: send a message to @weirdcitystudios on TikTok or @weirdcitystories on Instagram.</footer>
+
+</body></html>
